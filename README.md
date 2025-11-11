@@ -1,0 +1,2 @@
+# Seppo
+Joogi ostmise süsteem
